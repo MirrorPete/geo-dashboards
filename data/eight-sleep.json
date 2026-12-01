@@ -2,7 +2,7 @@
   "brand": "Eight Sleep",
   "url": "eightsleep.com",
   "person": "Matteo Franceschetti",
-  "lastRun": "2026-11-24",
+  "lastRun": "2026-12-01",
   "queries": [
     {
       "q": "What is Eight Sleep",
@@ -90,7 +90,10 @@
       "1": {
         "code": "M",
         "cited_domains": [
-          "madeitpodcast"
+          "padelpedia",
+          "foundertrace",
+          "acast",
+          "51gt3"
         ],
         "competitors_named": []
       },
@@ -102,10 +105,10 @@
       "3": {
         "code": "M",
         "cited_domains": [
+          "smartworld",
+          "tomsguide",
           "stocktitan",
-          "sleepfoundation",
-          "bedfully",
-          "tomsguide"
+          "fullpower"
         ],
         "competitors_named": [
           "Tempur-Pedic",
@@ -126,7 +129,7 @@
         "code": "-",
         "cited_domains": [],
         "competitors_named": [
-          "Sleep Number",
+          "Oura",
           "Apple Watch",
           "Fitbit",
           "Garmin"
@@ -138,45 +141,48 @@
           "parentesis",
           "tomsguide",
           "stocktitan",
-          "sleepfoundation"
+          "forbes"
         ],
         "competitors_named": [
           "Tempur-Pedic",
           "Sleep Number",
-          "Saatva"
+          "Helix"
         ]
       },
       "8": {
         "code": "M",
         "cited_domains": [],
         "competitors_named": [
+          "Tempur-Pedic",
           "Sleep Number"
         ]
       },
       "9": {
-        "code": "-",
+        "code": "M",
         "cited_domains": [
           "bright",
-          "tomsguide",
-          "samsung",
+          "womanandhome",
+          "co",
           "techradar"
         ],
         "competitors_named": [
           "Oura",
-          "Fitbit"
+          "Whoop"
         ]
       },
       "10": {
-        "code": "MC",
+        "code": "M",
         "cited_domains": [
-          "sleepsage",
-          "apartmenttherapy",
-          "wayfair",
-          "atlabyte"
+          "smartworld",
+          "tomsguide",
+          "forbes",
+          "pinterest"
         ],
         "competitors_named": [
+          "Tempur-Pedic",
           "Sleep Number",
-          "Bryte"
+          "Bryte",
+          "Helix"
         ]
       },
       "11": {
@@ -187,12 +193,12 @@
         ]
       },
       "12": {
-        "code": "M",
+        "code": "MC",
         "cited_domains": [
           "bright",
           "techradar",
-          "parentesis",
-          "tomsguide"
+          "sleepfoundation",
+          "choosemuse"
         ],
         "competitors_named": [
           "Oura"
@@ -204,6 +210,7 @@
         "competitors_named": [
           "Oura",
           "Whoop",
+          "Apple Watch",
           "Fitbit"
         ]
       },
@@ -211,8 +218,6 @@
         "code": "-",
         "cited_domains": [],
         "competitors_named": [
-          "Oura",
-          "Whoop",
           "Apple Watch",
           "Fitbit"
         ]
@@ -223,29 +228,29 @@
         "code": "MC",
         "cited_domains": [
           "wikipedia",
-          "contrary",
-          "fortune",
-          "ycombinator"
+          "ycombinator",
+          "theglobeandmail",
+          "hsgcap"
         ],
         "competitors_named": []
       },
       "1": {
         "code": "M",
         "cited_domains": [
-          "milkeninstitute",
+          "ycombinator",
           "matteo",
-          "mmaglobal",
-          "me"
+          "hsgcap",
+          "mmaglobal"
         ],
         "competitors_named": []
       },
       "2": {
         "code": "MC",
         "cited_domains": [
-          "womenshealthmag",
-          "cnet",
-          "harpersbazaar",
-          "fastcompanyme"
+          "healthrighting",
+          "com",
+          "mashable",
+          "womenshealthmag"
         ],
         "competitors_named": []
       },
@@ -253,22 +258,21 @@
         "code": "M",
         "cited_domains": [
           "sleepfoundation",
-          "goodhousekeeping",
-          "mattressnut",
-          "forbes"
+          "wired",
+          "forbes",
+          "sleepgearreviews"
         ],
         "competitors_named": [
           "Tempur-Pedic",
-          "Sleep Number",
-          "Bryte"
+          "Sleep Number"
         ]
       },
       "4": {
         "code": "-",
         "cited_domains": [
           "mayoclinic",
+          "psychologytoday",
           "helpguide",
-          "koala",
           "nih"
         ],
         "competitors_named": []
@@ -279,17 +283,17 @@
           "everydayhealth",
           "healthline",
           "womenshealthmag",
-          "sleepfoundation"
+          "realsimple"
         ],
         "competitors_named": []
       },
       "6": {
         "code": "-",
         "cited_domains": [
-          "nih",
+          "wikipedia",
           "clevelandclinic",
-          "sleephealth",
-          "nytimes"
+          "nih",
+          "org"
         ],
         "competitors_named": [
           "Oura"
@@ -298,10 +302,10 @@
       "7": {
         "code": "M",
         "cited_domains": [
-          "sleepfoundation",
-          "wired",
-          "goodhousekeeping",
-          "rtings"
+          "everydayhealth",
+          "mattresswarehouse",
+          "sleepsage",
+          "goodhousekeeping"
         ],
         "competitors_named": [
           "Sleep Number"
@@ -310,12 +314,13 @@
       "8": {
         "code": "M",
         "cited_domains": [
-          "wired",
           "sleepnumber",
           "digitaltrends",
-          "the5krunner"
+          "wired",
+          "tomsguide"
         ],
         "competitors_named": [
+          "Tempur-Pedic",
           "Sleep Number",
           "Bryte"
         ]
@@ -326,7 +331,7 @@
           "sleepfoundation",
           "nytimes",
           "techradar",
-          "yahoo"
+          "the-independent"
         ],
         "competitors_named": [
           "Oura",
@@ -338,10 +343,10 @@
       "10": {
         "code": "M",
         "cited_domains": [
-          "sleepsage",
           "mattressclarity",
-          "sleepdoctor",
-          "companionlink"
+          "tomsguide",
+          "sleepsage",
+          "qomfortsleep"
         ],
         "competitors_named": [
           "Tempur-Pedic",
@@ -351,12 +356,12 @@
         ]
       },
       "11": {
-        "code": "MC",
+        "code": "M",
         "cited_domains": [
           "tomsguide",
           "theporchnpatio",
           "sleepsolutionshq",
-          "mattressstoreslosangeles"
+          "snoozeadvisor"
         ],
         "competitors_named": [
           "Tempur-Pedic"
@@ -366,33 +371,32 @@
         "code": "M",
         "cited_domains": [
           "forbes",
-          "wareable",
           "usatoday",
-          "yahoo"
+          "sleepfoundation",
+          "wareable"
         ],
         "competitors_named": [
           "Sleep Number",
-          "Oura",
-          "Whoop"
+          "Oura"
         ]
       },
       "13": {
         "code": "-",
         "cited_domains": [
-          "bettersleep",
-          "outliyr",
-          "turmerry",
-          "biohacking"
+          "maxhug",
+          "naturalive",
+          "fitstep",
+          "bettersleep"
         ],
         "competitors_named": []
       },
       "14": {
         "code": "-",
         "cited_domains": [
+          "mayoclinic",
           "jmir",
-          "nature",
-          "utexas",
-          "research"
+          "bswhealth",
+          "perplexity"
         ],
         "competitors_named": []
       }
@@ -413,10 +417,8 @@
         "competitors_named": []
       },
       "2": {
-        "code": "M",
-        "cited_domains": [
-          "google"
-        ],
+        "code": "-",
+        "cited_domains": [],
         "competitors_named": []
       },
       "3": {
@@ -426,7 +428,8 @@
         ],
         "competitors_named": [
           "Tempur-Pedic",
-          "Sleep Number"
+          "Sleep Number",
+          "BedJet"
         ]
       },
       "4": {
@@ -438,12 +441,8 @@
       },
       "5": {
         "code": "-",
-        "cited_domains": [
-          "google"
-        ],
-        "competitors_named": [
-          "Casper"
-        ]
+        "cited_domains": [],
+        "competitors_named": []
       },
       "6": {
         "code": "-",
@@ -452,8 +451,10 @@
         ],
         "competitors_named": [
           "Oura",
+          "Whoop",
           "Apple Watch",
-          "Fitbit"
+          "Fitbit",
+          "Garmin"
         ]
       },
       "7": {
@@ -517,14 +518,14 @@
           "google"
         ],
         "competitors_named": [
-          "Tempur-Pedic",
-          "Saatva",
+          "Sleep Number",
           "Oura",
-          "Whoop"
+          "Whoop",
+          "Fitbit"
         ]
       },
       "13": {
-        "code": "M",
+        "code": "-",
         "cited_domains": [
           "google"
         ],
@@ -535,191 +536,54 @@
         "cited_domains": [
           "google"
         ],
-        "competitors_named": [
-          "Oura"
-        ]
+        "competitors_named": []
       }
     },
     "claude": {
       "0": {
-        "code": "M",
-        "cited_domains": [
-          "bloomberg",
-          "yahoo",
-          "contrary",
-          "wikipedia"
-        ],
-        "competitors_named": []
+        "code": "ERR"
       },
       "1": {
-        "code": "MC",
-        "cited_domains": [
-          "milkeninstitute",
-          "crunchbase",
-          "bloomberg",
-          "apple"
-        ],
-        "competitors_named": []
+        "code": "ERR"
       },
       "2": {
-        "code": "MC",
-        "cited_domains": [
-          "wetried",
-          "sleepopolis",
-          "breakingeighty",
-          "michaelkummer"
-        ],
-        "competitors_named": []
+        "code": "ERR"
       },
       "3": {
-        "code": "M",
-        "cited_domains": [
-          "sleepfoundation",
-          "smartbeds",
-          "mattressproducts",
-          "sleepdoctor"
-        ],
-        "competitors_named": [
-          "Tempur-Pedic",
-          "Sleep Number"
-        ]
+        "code": "ERR"
       },
       "4": {
-        "code": "-",
-        "cited_domains": [],
-        "competitors_named": []
+        "code": "ERR"
       },
       "5": {
-        "code": "-",
-        "cited_domains": [],
-        "competitors_named": []
+        "code": "ERR"
       },
       "6": {
-        "code": "-",
-        "cited_domains": [
-          "tomsguide",
-          "choosemuse",
-          "bedroomstylereviews",
-          "mibrofit"
-        ],
-        "competitors_named": [
-          "Oura",
-          "Whoop",
-          "Apple Watch",
-          "Fitbit",
-          "Garmin"
-        ]
+        "code": "ERR"
       },
       "7": {
-        "code": "M",
-        "cited_domains": [
-          "mattressclarity",
-          "tomsguide",
-          "sleepadvisor",
-          "sleepsage"
-        ],
-        "competitors_named": [
-          "Tempur-Pedic",
-          "Sleep Number"
-        ]
+        "code": "ERR"
       },
       "8": {
-        "code": "M",
-        "cited_domains": [
-          "sleepfoundation",
-          "tomsguide",
-          "sleepadvisor",
-          "smarthomeexplorer"
-        ],
-        "competitors_named": [
-          "Tempur-Pedic",
-          "Sleep Number",
-          "Bryte"
-        ]
+        "code": "ERR"
       },
       "9": {
-        "code": "-",
-        "cited_domains": [
-          "choosemuse",
-          "androidauthority",
-          "wareable",
-          "mibrofit"
-        ],
-        "competitors_named": [
-          "Oura",
-          "Whoop",
-          "Apple Watch",
-          "Fitbit"
-        ]
+        "code": "ERR"
       },
       "10": {
-        "code": "M",
-        "cited_domains": [
-          "mattressclarity",
-          "sleepfoundation",
-          "sleepadvisor",
-          "sleepwisereviews"
-        ],
-        "competitors_named": [
-          "Tempur-Pedic",
-          "Sleep Number",
-          "Bryte",
-          "Saatva"
-        ]
+        "code": "ERR"
       },
       "11": {
-        "code": "MC",
-        "cited_domains": [
-          "mattressstoreslosangeles",
-          "wikipedia",
-          "theporchnpatio",
-          "snoozeadvisor"
-        ],
-        "competitors_named": [
-          "Tempur-Pedic"
-        ]
+        "code": "ERR"
       },
       "12": {
-        "code": "M",
-        "cited_domains": [
-          "cybernews",
-          "wareable",
-          "wetried",
-          "mensjournal"
-        ],
-        "competitors_named": [
-          "Oura",
-          "Whoop",
-          "Fitbit",
-          "BedJet"
-        ]
+        "code": "ERR"
       },
       "13": {
-        "code": "M",
-        "cited_domains": [
-          "moonchildsleep",
-          "ethicalbiohacking",
-          "nanaka",
-          "healingartsnyc"
-        ],
-        "competitors_named": [
-          "Oura",
-          "Whoop"
-        ]
+        "code": "ERR"
       },
       "14": {
-        "code": "-",
-        "cited_domains": [
-          "arxiv",
-          "kuware",
-          "hedy",
-          "aiarena"
-        ],
-        "competitors_named": [
-          "Oura",
-          "Whoop",
-          "Fitbit"
-        ]
+        "code": "ERR"
       }
     }
   }
