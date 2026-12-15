@@ -2,7 +2,7 @@
   "brand": "The Media Copilot",
   "url": "mediacopilot.ai",
   "person": "Pete Pachal",
-  "lastRun": "2026-12-08",
+  "lastRun": "2026-12-15",
   "queries": [
     {
       "q": "What is The Media Copilot",
@@ -90,71 +90,85 @@
       "1": {
         "code": "M",
         "cited_domains": [
-          "fastcompany",
-          "forbes",
-          "ukings"
+          "econify",
+          "muckrack",
+          "me"
         ],
         "competitors_named": []
       },
       "2": {
         "code": "-",
         "cited_domains": [],
-        "competitors_named": []
+        "competitors_named": [
+          "Reuters Institute"
+        ]
       },
       "3": {
         "code": "-",
         "cited_domains": [
-          "visualping",
-          "reduct",
-          "techradar",
-          "ao"
+          "otter",
+          "usenotepress",
+          "transkriptor",
+          "goflash"
         ],
         "competitors_named": []
       },
       "4": {
         "code": "-",
         "cited_domains": [
-          "openai",
           "asu",
+          "openai",
           "niemanlab",
-          "youtube"
+          "axios"
         ],
-        "competitors_named": []
+        "competitors_named": [
+          "Reuters Institute"
+        ]
       },
       "5": {
         "code": "-",
         "cited_domains": [],
-        "competitors_named": []
+        "competitors_named": [
+          "Reuters Institute"
+        ]
       },
       "6": {
         "code": "-",
         "cited_domains": [],
-        "competitors_named": []
+        "competitors_named": [
+          "JournalismAI",
+          "Reuters Institute"
+        ]
       },
       "7": {
-        "code": "MC",
+        "code": "-",
         "cited_domains": [
           "nctj",
+          "openai",
           "cuny",
-          "pulitzercenter",
-          "openai"
+          "pulitzercenter"
         ],
         "competitors_named": []
       },
       "8": {
         "code": "-",
         "cited_domains": [
-          "coursera",
           "nctj",
+          "pulitzercenter",
           "journalists",
-          "pulitzercenter"
+          "coursera"
         ],
-        "competitors_named": []
+        "competitors_named": [
+          "JournalismAI"
+        ]
       },
       "9": {
         "code": "-",
         "cited_domains": [
-          "google"
+          "mumbaitech",
+          "infocepts",
+          "industrialautomationindia",
+          "stellagent"
         ],
         "competitors_named": []
       },
@@ -162,19 +176,22 @@
         "code": "-",
         "cited_domains": [
           "axios",
-          "hark",
+          "medium",
           "substack",
-          "reletter"
+          "theaireport"
         ],
-        "competitors_named": []
+        "competitors_named": [
+          "The Rundown AI",
+          "Ben's Bites"
+        ]
       },
       "11": {
         "code": "-",
         "cited_domains": [
-          "pulitzercenter",
           "isoj",
+          "pulitzercenter",
           "ac",
-          "wan-ifra"
+          "co"
         ],
         "competitors_named": [
           "JournalismAI",
@@ -185,8 +202,8 @@
         "code": "-",
         "cited_domains": [],
         "competitors_named": [
+          "JournalismAI",
           "Knight Center",
-          "Reuters Institute",
           "Nieman Lab"
         ]
       },
@@ -205,7 +222,9 @@
       "0": {
         "code": "MC",
         "cited_domains": [
-          "linkedin"
+          "linkedin",
+          "rephonic",
+          "yoast"
         ],
         "competitors_named": []
       },
@@ -213,49 +232,49 @@
         "code": "MC",
         "cited_domains": [
           "petepachal",
-          "fastcompany",
+          "linkedin",
           "prsa",
-          "prweek"
+          "fastcompany"
         ],
         "competitors_named": []
       },
       "2": {
         "code": "-",
         "cited_domains": [
-          "ethicsandjournalism",
+          "co",
           "irex",
-          "theopennotebook",
-          "mediahelpingmedia"
+          "mediahelpingmedia",
+          "cjr"
         ],
         "competitors_named": []
       },
       "3": {
         "code": "-",
         "cited_domains": [
-          "visualping",
           "otio",
-          "aitoolkitpro",
-          "aipedia"
+          "visualping",
+          "toolsground",
+          "aiinity"
         ],
         "competitors_named": []
       },
       "4": {
         "code": "-",
         "cited_domains": [
-          "niemanlab",
           "openai",
-          "ac",
-          "aifornewsroom"
+          "theconversation",
+          "ap",
+          "asu"
         ],
         "competitors_named": []
       },
       "5": {
         "code": "-",
         "cited_domains": [
+          "theguardian",
           "sagepub",
-          "tandfonline",
-          "usi",
-          "unesco"
+          "wiley",
+          "doaj"
         ],
         "competitors_named": []
       },
@@ -264,7 +283,7 @@
         "cited_domains": [
           "reutersagency",
           "aifornewsroom",
-          "niemanlab",
+          "openai",
           "inma"
         ],
         "competitors_named": []
@@ -272,22 +291,22 @@
       "7": {
         "code": "MC",
         "cited_domains": [
-          "cuny",
+          "journalismai",
+          "ac",
           "journalists",
-          "poynter",
-          "pulitzercenter"
+          "cuny"
         ],
         "competitors_named": [
-          "Poynter"
+          "JournalismAI"
         ]
       },
       "8": {
         "code": "-",
         "cited_domains": [
-          "cuny",
           "coursera",
+          "journalismai",
           "journalists",
-          "journalismai"
+          "cuny"
         ],
         "competitors_named": [
           "JournalismAI",
@@ -300,7 +319,7 @@
           "audiencers",
           "pimliko",
           "journalismai",
-          "ordodigital"
+          "bain"
         ],
         "competitors_named": [
           "JournalismAI"
@@ -310,9 +329,9 @@
         "code": "MC",
         "cited_domains": [
           "co",
-          "ahrefs",
+          "ijnet",
           "journaliststoolbox",
-          "ijnet"
+          "theinformation"
         ],
         "competitors_named": [
           "JournalismAI"
@@ -322,9 +341,9 @@
         "code": "-",
         "cited_domains": [
           "co",
-          "substack",
           "qoshe",
-          "mvpr"
+          "substack",
+          "thesuperskills"
         ],
         "competitors_named": [
           "JournalismAI"
@@ -333,32 +352,34 @@
       "12": {
         "code": "MC",
         "cited_domains": [
+          "journaliststoolbox",
           "journalismai",
           "cursarium",
-          "freeacademy",
-          "coursera"
+          "ac"
         ],
         "competitors_named": [
-          "JournalismAI"
+          "JournalismAI",
+          "Knight Center",
+          "Poynter"
         ]
       },
       "13": {
         "code": "-",
         "cited_domains": [
-          "coursera",
           "jasper",
           "cision",
-          "lexisnexis"
+          "coursera",
+          "prnewswire"
         ],
         "competitors_named": []
       },
       "14": {
         "code": "-",
         "cited_domains": [
-          "hostinger",
-          "hubspot",
           "hbr",
-          "ibm"
+          "hubspot",
+          "ibm",
+          "edu"
         ],
         "competitors_named": []
       }
@@ -416,18 +437,18 @@
         "competitors_named": []
       },
       "7": {
-        "code": "-",
+        "code": "M",
         "cited_domains": [
           "google"
         ],
         "competitors_named": [
           "JournalismAI",
           "Knight Center",
-          "Poynter"
+          "Reuters Institute"
         ]
       },
       "8": {
-        "code": "-",
+        "code": "M",
         "cited_domains": [
           "google"
         ],
@@ -450,7 +471,8 @@
           "google"
         ],
         "competitors_named": [
-          "Reuters Institute"
+          "The Rundown AI",
+          "Superhuman AI"
         ]
       },
       "11": {
@@ -469,6 +491,7 @@
           "google"
         ],
         "competitors_named": [
+          "JournalismAI",
           "Knight Center",
           "Poynter"
         ]
