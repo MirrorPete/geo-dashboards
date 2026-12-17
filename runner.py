@@ -138,7 +138,8 @@ def run_anthropic(query):
         "https://api.anthropic.com/v1/messages",
         headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
         json={
-            "model": "claude-sonnet-4-5",
+            "model": "claude-sonnet-5-5",  # since Dec 17, 2026; claude-sonnet-4-5 was retired and returned 404s from Dec 1
+            "thinking": {"type": "between_tools"},  # no extended thinking, as on the old model; only Sonnet 5.5 accepts this value
             "max_tokens": 4096,
             "messages": [{"role": "user", "content": query}],
             "tools": [{"type": "web_search_20250305", "name": "web_search", "max_uses": 3}],
